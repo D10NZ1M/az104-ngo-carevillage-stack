@@ -1,6 +1,5 @@
 # az104-ngo-carevillage-stack
-Hands-on AZ-104 study project, building Azure infrastructure for a simulated South African NGO with multi-funder compliance  documented from beginner to exam day.
-👋 Where I'm Starting From
+Hands-on AZ-104 study project, building Azure infrastructure for a simulated South African NGO with multi-funder compliance  documented from beginner to exam day. Where I'm Starting From
 I'm being upfront about this because cuase rather than you'll know exactly what they're looking at:
 
 4+ years of IT experience across service desk support, Microsoft 365 administration, and IT asset management.
@@ -21,4 +20,4 @@ Manual, spreadsheet-based receipt and invoice tracking with no audit trail
 No centralized control over who can access what, including sensitive beneficiary data
 Constant outages (load shedding + flaky branch ISPs) with no fast way to tell what caused them
 No provable POPIA/compliance posture for funders who require it
-The hardest one: money from government, corporate, and individual donors has to be tracked, reported, and audited separately — one funder's data can never be commingled with another's
+The hardest one money from government, corporate, and individual donors has to be tracked, reported, and audited separately one funder's data can never be commingled with another's
